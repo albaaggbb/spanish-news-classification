@@ -1,0 +1,36 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment files
+.env
+*.env
+*.yml
+*.yaml
+*.lock
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Logs and outputs
+*.log
+*.out
+
+# NLTK and spaCy downloads
+nltk_data/
+*.spacy
+
+# VSCode settings
+.vscode/
+
+# MacOS
+.DS_Store
+
+# PyCharm
+.idea/
